@@ -8,45 +8,45 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@500;600;700&display=swap');
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--green:#9dff00;--cyan:#00f5ff;--purple:#9b5cff;--bg:#030505;--card:#0a0f0d}
-body{
-  font-family:Rajdhani,Arial,sans-serif;color:#fff;background:
-  radial-gradient(circle at 10% 10%,rgba(157,255,0,.14),transparent 25%),
-  radial-gradient(circle at 90% 20%,rgba(0,245,255,.12),transparent 25%),
-  radial-gradient(circle at 50% 100%,rgba(155,92,255,.12),transparent 30%),#030505;
-  min-height:100vh;
-}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(120deg,transparent 40%,rgba(157,255,0,.025) 50%,transparent 60%);background-size:300% 300%;animation:shine 8s linear infinite}
-@keyframes shine{to{background-position:300% 0}}
-.container{width:min(1050px,92%);margin:auto}
-header{text-align:center;padding:35px 0 20px}
-.logo{width:min(290px,75vw);border-radius:50%;filter:drop-shadow(0 0 28px rgba(157,255,0,.55));animation:float 4s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-7px)}}
-.brand{font-family:Orbitron,Arial;font-weight:800;font-size:clamp(30px,8vw,58px);letter-spacing:3px;color:var(--green);text-shadow:0 0 18px rgba(157,255,0,.45)}
-.tag{letter-spacing:6px;color:#b7c3ba;margin-top:7px}
-.hero{margin:18px 0 32px;padding:28px;border:1px solid #34582b;border-radius:26px;background:linear-gradient(145deg,rgba(11,18,13,.96),rgba(4,8,7,.94));box-shadow:0 0 45px rgba(157,255,0,.08)}
-.hero h2{text-align:center;font-family:Orbitron;color:#fff;font-size:clamp(21px,5vw,34px);margin-bottom:10px}
-.hero p{text-align:center;color:#b9c5bc;font-size:18px;line-height:1.55}
-.badges{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:18px 0}
-.badge{padding:8px 13px;border:1px solid #385936;border-radius:999px;background:#0b150b;color:#cfe3ce}
-.section-title{text-align:center;font-family:Orbitron;color:#9dff00;font-size:25px;margin:30px 0 16px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
-.card{position:relative;overflow:hidden;padding:24px;border-radius:23px;background:linear-gradient(145deg,#0c1410,#060a08);border:1px solid #29452c;box-shadow:0 12px 35px rgba(0,0,0,.35)}
-.card:after{content:"";position:absolute;width:130px;height:130px;right:-55px;top:-55px;border-radius:50%;background:rgba(157,255,0,.12);filter:blur(2px)}
-.card.fluorite{border-color:#5b3d83}.card.fluorite:after{background:rgba(155,92,255,.15)}
-.card h3{font-family:Orbitron;font-size:24px;color:var(--green);margin-bottom:8px}.fluorite h3{color:#c08aff}
-.card .desc{color:#aebbb1;line-height:1.55;min-height:70px}
-.price{margin:17px 0;display:grid;gap:8px}
-.price div{display:flex;justify-content:space-between;padding:10px 12px;border-radius:10px;background:#0d1710;border:1px solid #1d3220;font-weight:700;font-size:18px}
-.price strong{color:var(--green)}.fluorite .price strong{color:#c08aff}
-.btn{display:block;text-align:center;text-decoration:none;padding:13px;border-radius:12px;background:linear-gradient(90deg,#9dff00,#d5ff74);color:#071006;font-weight:800;font-size:17px;box-shadow:0 0 20px rgba(157,255,0,.2)}
-.fluorite .btn{background:linear-gradient(90deg,#9b5cff,#d3b7ff);color:#10051d}
-.certificate{margin-top:18px;padding:22px;border:1px solid #3d4e66;border-radius:22px;background:linear-gradient(145deg,#091018,#07090c);text-align:center}
-.certificate h3{font-family:Orbitron;color:#00f5ff;font-size:23px}.certificate .cert-price{font-size:30px;font-weight:800;color:#00f5ff;margin:7px}
-.info{margin-top:22px;padding:22px;border-radius:20px;background:#070d09;border:1px solid #233b26;text-align:center;color:#aebbb1;line-height:1.7}
-.whatsapp{margin:24px auto 0;display:block;max-width:400px;text-decoration:none;text-align:center;padding:15px;border-radius:14px;background:#20d66b;color:#031107;font-weight:800;font-size:19px;box-shadow:0 0 25px rgba(32,214,107,.2)}
-footer{text-align:center;padding:35px 0 22px;color:#647066;font-size:14px}
-@media(max-width:520px){.tag{letter-spacing:3px;font-size:13px}.hero{padding:21px}.card{padding:20px}}
+:root{--g:#9dff00;--c:#00f5ff;--p:#a15cff;--bg:#030505}
+html{scroll-behavior:smooth}
+body{font-family:Rajdhani,Arial,sans-serif;color:#fff;background:
+radial-gradient(circle at 8% 5%,rgba(157,255,0,.16),transparent 25%),
+radial-gradient(circle at 92% 18%,rgba(0,245,255,.13),transparent 24%),
+radial-gradient(circle at 50% 100%,rgba(161,92,255,.14),transparent 32%),var(--bg);min-height:100vh}
+.container{width:min(1080px,92%);margin:auto}
+header{text-align:center;padding:30px 0 18px}
+.logo{width:min(290px,76vw);border-radius:50%;filter:drop-shadow(0 0 30px rgba(157,255,0,.6))}
+.brand{font-family:Orbitron;font-size:clamp(30px,8vw,58px);font-weight:800;letter-spacing:3px;color:var(--g);text-shadow:0 0 20px #9dff0055}
+.tag{letter-spacing:5px;color:#b8c3ba}
+.hero{margin:18px 0 30px;padding:28px;border:1px solid #385d2e;border-radius:26px;background:linear-gradient(145deg,#0b120eeF,#050907F5);box-shadow:0 0 45px #9dff0010;text-align:center}
+.hero h2{font-family:Orbitron;font-size:clamp(21px,5vw,33px);margin-bottom:10px}
+.hero p{color:#b8c4bb;font-size:18px;line-height:1.6}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:17px}
+.badge{padding:8px 12px;border-radius:999px;background:#0b160b;border:1px solid #355d31;color:#d5e6d1}
+.section-title{text-align:center;font-family:Orbitron;color:var(--g);font-size:26px;margin:30px 0 16px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{padding:24px;border-radius:23px;background:linear-gradient(145deg,#0b130f,#060907);border:1px solid #29462d;box-shadow:0 14px 38px #0007}
+.card.fluorite{border-color:#5b3b7d}
+.card h3{font-family:Orbitron;color:var(--g);font-size:24px;margin-bottom:8px}
+.card.fluorite h3{color:#c18cff}
+.desc{color:#aebbb1;line-height:1.55;min-height:78px}
+.prices{display:grid;gap:8px;margin:17px 0}
+.price{display:flex;justify-content:space-between;padding:10px 12px;border-radius:10px;background:#0d1710;border:1px solid #203822;font-size:18px;font-weight:700}
+.price b{color:var(--g)}
+.fluorite .price b{color:#c18cff}
+label{display:block;color:#d9e4da;font-weight:700;margin:12px 0 7px}
+select{width:100%;padding:13px;border-radius:12px;border:1px solid #355736;background:#071008;color:#fff;font-size:17px;outline:none}
+.btn{display:block;width:100%;border:0;text-decoration:none;text-align:center;padding:14px;border-radius:12px;background:linear-gradient(90deg,var(--g),#ddff83);color:#071006;font-weight:800;font-size:17px;cursor:pointer;margin-top:12px}
+.fluorite .btn{background:linear-gradient(90deg,var(--p),#d7bdff);color:#10051c}
+.cert{margin-top:18px;padding:23px;text-align:center;border:1px solid #2f6270;border-radius:22px;background:linear-gradient(145deg,#071117,#06090b)}
+.cert h3{font-family:Orbitron;color:var(--c);font-size:23px}.cert .big{font-size:31px;font-weight:800;color:var(--c);margin:7px}
+.social{margin:28px 0;padding:25px;text-align:center;border:1px solid #205c4a;border-radius:22px;background:#06100c}
+.social h3{font-family:Orbitron;color:#52ff9b;font-size:22px}
+.social p{color:#aebbb1;margin:8px 0 16px}
+.channel{display:inline-block;text-decoration:none;padding:14px 22px;border-radius:12px;background:#20d66b;color:#031107;font-weight:800;font-size:17px;box-shadow:0 0 22px #20d66b33}
+footer{text-align:center;color:#647067;padding:30px 0 22px;font-size:14px}
+.notice{margin-top:20px;text-align:center;color:#849187;font-size:13px;line-height:1.6}
 </style>
 </head>
 <body>
@@ -59,7 +59,7 @@ footer{text-align:center;padding:35px 0 22px;color:#647066;font-size:14px}
 
 <section class="hero">
 <h2>⚡ LEVEL UP YOUR GAME ⚡</h2>
-<p>Produtos premium para gaming, com atendimento direto e rápido.</p>
+<p>Escolha o produto e depois selecione a duração que deseja.</p>
 <div class="badges">
 <span class="badge">SEM ROOT</span>
 <span class="badge">VERSÃO GLOBAL</span>
@@ -71,41 +71,66 @@ footer{text-align:center;padding:35px 0 22px;color:#647066;font-size:14px}
 
 <h2 class="section-title">🔥 PRODUTOS</h2>
 <section class="products">
+
 <article class="card">
 <h3>🟢 DRIP CLIENT</h3>
-<p class="desc">SEM ROOT • VERSÃO GLOBAL<br>Compatível com CS Rank / BR Rank / Personalizada.<br>Correção de Random Ban conforme atualização disponível.</p>
-<div class="price">
-<div><span>1 Day</span><strong>$2</strong></div>
-<div><span>7 Days</span><strong>$5</strong></div>
-<div><span>30 Days</span><strong>$18</strong></div>
+<p class="desc">SEM ROOT • VERSÃO GLOBAL<br>Compatível com CS Rank / BR Rank / Personalizada.<br>Correções e compatibilidade podem variar conforme a versão.</p>
+<div class="prices">
+<div class="price"><span>1 Day</span><b>$2</b></div>
+<div class="price"><span>7 Days</span><b>$5</b></div>
+<div class="price"><span>30 Days</span><b>$18</b></div>
 </div>
-<a class="btn" href="https://wa.me/212763556489?text=Olá%2C%20quero%20DRIP%20CLIENT" target="_blank">COMPRAR VIA WHATSAPP</a>
+<label for="dripDuration">Escolha a duração:</label>
+<select id="dripDuration">
+<option value="1 Day — $2">1 Day — $2</option>
+<option value="7 Days — $5">7 Days — $5</option>
+<option value="30 Days — $18">30 Days — $18</option>
+</select>
+<button class="btn" onclick="buy('DRIP CLIENT','dripDuration')">COMPRAR VIA WHATSAPP</button>
 </article>
 
 <article class="card fluorite">
 <h3>💜 FLUORITE</h3>
-<p class="desc">Produto premium para gaming.<br>Consulte disponibilidade e versão atual diretamente no WhatsApp.</p>
-<div class="price">
-<div><span>1 Day</span><strong>$5</strong></div>
-<div><span>7 Days</span><strong>$15</strong></div>
-<div><span>30 Days</span><strong>$25</strong></div>
+<p class="desc">Produto premium para gaming.<br>Consulte a versão e disponibilidade antes da compra.</p>
+<div class="prices">
+<div class="price"><span>1 Day</span><b>$5</b></div>
+<div class="price"><span>7 Days</span><b>$15</b></div>
+<div class="price"><span>30 Days</span><b>$25</b></div>
 </div>
-<a class="btn" href="https://wa.me/212763556489?text=Olá%2C%20quero%20FLUORITE" target="_blank">COMPRAR VIA WHATSAPP</a>
+<label for="fluoriteDuration">Escolha a duração:</label>
+<select id="fluoriteDuration">
+<option value="1 Day — $5">1 Day — $5</option>
+<option value="7 Days — $15">7 Days — $15</option>
+<option value="30 Days — $25">30 Days — $25</option>
+</select>
+<button class="btn" onclick="buy('FLUORITE','fluoriteDuration')">COMPRAR VIA WHATSAPP</button>
 </article>
+
 </section>
 
-<section class="certificate">
+<section class="cert">
 <h3>🛡️ CERTIFICATE</h3>
-<div class="cert-price">$10</div>
-<p>Consulte os detalhes e a disponibilidade pelo WhatsApp.</p>
-<a class="whatsapp" href="https://wa.me/212763556489?text=Olá%2C%20quero%20CERTIFICATE%20por%20%2410" target="_blank">📱 +212 763-556489</a>
+<div class="big">$10</div>
+<p>Certificate disponível. Consulte os detalhes pelo WhatsApp.</p>
+<a class="channel" href="https://wa.me/212763556489?text=Olá%2C%20quero%20CERTIFICATE%20por%20%2410" target="_blank">📱 COMPRAR CERTIFICATE</a>
 </section>
 
-<div class="info">
-⚠️ As informações de compatibilidade podem variar conforme aparelho, jogo e atualização. Consulte o suporte antes da compra.
-</div>
+<section class="social">
+<h3>📢 ENTRE NO NOSSO CANAL</h3>
+<p>Acompanhe novidades, atualizações e anúncios da GREEN CHEATS.</p>
+<a class="channel" href="https://whatsapp.com/channel/0029VbCxO5d1NCrSiq36LF0G" target="_blank">💚 ENTRAR NO CANAL WHATSAPP</a>
+</section>
 
+<p class="notice">⚠️ Compatibilidade e funcionamento podem variar conforme aparelho, jogo e atualização. Consulte o suporte antes da compra.</p>
 <footer>© 2026 GREEN CHEATS — PREMIUM GAMING STORE</footer>
 </div>
+
+<script>
+function buy(product, selectId){
+  const duration=document.getElementById(selectId).value;
+  const text=`Olá, quero comprar ${product} — ${duration}.`;
+  window.open('https://wa.me/212763556489?text='+encodeURIComponent(text),'_blank');
+}
+</script>
 </body>
 </html>
