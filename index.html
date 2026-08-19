@@ -1,54 +1,111 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="GREEN CHEATS — Premium Gaming Store">
 <title>GREEN CHEATS | Premium Gaming Store</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#050805;color:#fff;font-family:Arial,Tahoma,sans-serif}
-.wrap{max-width:900px;margin:auto;padding:20px}
-header{text-align:center;padding:20px 0 10px}
-.logo{width:min(330px,90vw);border-radius:50%;filter:drop-shadow(0 0 25px #7dff00)}
-h1{color:#9cff00;font-size:42px;margin:12px 0 4px}.sub{color:#aeb8aa}
-.hero,.card{background:#0b120a;border:1px solid #416d29;border-radius:22px;box-shadow:0 0 25px #7dff0018}
-.hero{text-align:center;padding:25px;margin:22px 0}
-.hero h2{margin:0 0 10px;color:#9cff00}.hero p{line-height:1.8;color:#c6cec2}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{padding:22px;text-align:center}.card h3{color:#9cff00;font-size:24px;margin:5px}
-.card p{color:#adb7a9;line-height:1.7}
-.btn{display:inline-block;margin-top:14px;padding:13px 20px;border-radius:12px;background:#9cff00;color:#061006;text-decoration:none;font-weight:bold}
-footer{text-align:center;color:#697365;margin:35px 0 10px;font-size:13px}
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--green:#9dff00;--cyan:#00f5ff;--purple:#9b5cff;--bg:#030505;--card:#0a0f0d}
+body{
+  font-family:Rajdhani,Arial,sans-serif;color:#fff;background:
+  radial-gradient(circle at 10% 10%,rgba(157,255,0,.14),transparent 25%),
+  radial-gradient(circle at 90% 20%,rgba(0,245,255,.12),transparent 25%),
+  radial-gradient(circle at 50% 100%,rgba(155,92,255,.12),transparent 30%),#030505;
+  min-height:100vh;
+}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(120deg,transparent 40%,rgba(157,255,0,.025) 50%,transparent 60%);background-size:300% 300%;animation:shine 8s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+.container{width:min(1050px,92%);margin:auto}
+header{text-align:center;padding:35px 0 20px}
+.logo{width:min(290px,75vw);border-radius:50%;filter:drop-shadow(0 0 28px rgba(157,255,0,.55));animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-7px)}}
+.brand{font-family:Orbitron,Arial;font-weight:800;font-size:clamp(30px,8vw,58px);letter-spacing:3px;color:var(--green);text-shadow:0 0 18px rgba(157,255,0,.45)}
+.tag{letter-spacing:6px;color:#b7c3ba;margin-top:7px}
+.hero{margin:18px 0 32px;padding:28px;border:1px solid #34582b;border-radius:26px;background:linear-gradient(145deg,rgba(11,18,13,.96),rgba(4,8,7,.94));box-shadow:0 0 45px rgba(157,255,0,.08)}
+.hero h2{text-align:center;font-family:Orbitron;color:#fff;font-size:clamp(21px,5vw,34px);margin-bottom:10px}
+.hero p{text-align:center;color:#b9c5bc;font-size:18px;line-height:1.55}
+.badges{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:18px 0}
+.badge{padding:8px 13px;border:1px solid #385936;border-radius:999px;background:#0b150b;color:#cfe3ce}
+.section-title{text-align:center;font-family:Orbitron;color:#9dff00;font-size:25px;margin:30px 0 16px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{position:relative;overflow:hidden;padding:24px;border-radius:23px;background:linear-gradient(145deg,#0c1410,#060a08);border:1px solid #29452c;box-shadow:0 12px 35px rgba(0,0,0,.35)}
+.card:after{content:"";position:absolute;width:130px;height:130px;right:-55px;top:-55px;border-radius:50%;background:rgba(157,255,0,.12);filter:blur(2px)}
+.card.fluorite{border-color:#5b3d83}.card.fluorite:after{background:rgba(155,92,255,.15)}
+.card h3{font-family:Orbitron;font-size:24px;color:var(--green);margin-bottom:8px}.fluorite h3{color:#c08aff}
+.card .desc{color:#aebbb1;line-height:1.55;min-height:70px}
+.price{margin:17px 0;display:grid;gap:8px}
+.price div{display:flex;justify-content:space-between;padding:10px 12px;border-radius:10px;background:#0d1710;border:1px solid #1d3220;font-weight:700;font-size:18px}
+.price strong{color:var(--green)}.fluorite .price strong{color:#c08aff}
+.btn{display:block;text-align:center;text-decoration:none;padding:13px;border-radius:12px;background:linear-gradient(90deg,#9dff00,#d5ff74);color:#071006;font-weight:800;font-size:17px;box-shadow:0 0 20px rgba(157,255,0,.2)}
+.fluorite .btn{background:linear-gradient(90deg,#9b5cff,#d3b7ff);color:#10051d}
+.certificate{margin-top:18px;padding:22px;border:1px solid #3d4e66;border-radius:22px;background:linear-gradient(145deg,#091018,#07090c);text-align:center}
+.certificate h3{font-family:Orbitron;color:#00f5ff;font-size:23px}.certificate .cert-price{font-size:30px;font-weight:800;color:#00f5ff;margin:7px}
+.info{margin-top:22px;padding:22px;border-radius:20px;background:#070d09;border:1px solid #233b26;text-align:center;color:#aebbb1;line-height:1.7}
+.whatsapp{margin:24px auto 0;display:block;max-width:400px;text-decoration:none;text-align:center;padding:15px;border-radius:14px;background:#20d66b;color:#031107;font-weight:800;font-size:19px;box-shadow:0 0 25px rgba(32,214,107,.2)}
+footer{text-align:center;padding:35px 0 22px;color:#647066;font-size:14px}
+@media(max-width:520px){.tag{letter-spacing:3px;font-size:13px}.hero{padding:21px}.card{padding:20px}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="container">
 <header>
 <img class="logo" src="logo.png" alt="GREEN CHEATS">
-<h1>GREEN CHEATS</h1>
-<div class="sub">PREMIUM GAMING STORE</div>
+<div class="brand">GREEN CHEATS</div>
+<div class="tag">PREMIUM GAMING STORE</div>
 </header>
 
 <section class="hero">
-<h2>🎮 مرحباً بكم في GREEN CHEATS</h2>
-<p>متجر Gaming بتصميم احترافي. اختار المنتج ديالك وتواصل معنا مباشرة عبر WhatsApp.</p>
-<a class="btn" href="https://wa.me/212763556489" target="_blank">📱 WhatsApp: +212 763-556489</a>
+<h2>⚡ LEVEL UP YOUR GAME ⚡</h2>
+<p>Produtos premium para gaming, com atendimento direto e rápido.</p>
+<div class="badges">
+<span class="badge">SEM ROOT</span>
+<span class="badge">VERSÃO GLOBAL</span>
+<span class="badge">CS RANK</span>
+<span class="badge">BR RANK</span>
+<span class="badge">PERSONALIZADA</span>
+</div>
 </section>
 
-<h2 style="text-align:center;color:#9cff00">🔥 منتجاتنا</h2>
-<div class="products">
-<div class="card">
+<h2 class="section-title">🔥 PRODUTOS</h2>
+<section class="products">
+<article class="card">
 <h3>🟢 DRIP CLIENT</h3>
-<p>للمعلومات على الأسعار والتوفر، تواصل معنا مباشرة.</p>
-<a class="btn" href="https://wa.me/212763556489?text=سلام%20بغيت%20معلومات%20على%20DRIP%20CLIENT" target="_blank">اطلب عبر WhatsApp</a>
+<p class="desc">SEM ROOT • VERSÃO GLOBAL<br>Compatível com CS Rank / BR Rank / Personalizada.<br>Correção de Random Ban conforme atualização disponível.</p>
+<div class="price">
+<div><span>1 Day</span><strong>$2</strong></div>
+<div><span>7 Days</span><strong>$5</strong></div>
+<div><span>30 Days</span><strong>$18</strong></div>
 </div>
-<div class="card">
-<h3>💎 FLUORITE</h3>
-<p>للمعلومات على الأسعار والتوفر، تواصل معنا مباشرة.</p>
-<a class="btn" href="https://wa.me/212763556489?text=سلام%20بغيت%20معلومات%20على%20FLUORITE" target="_blank">اطلب عبر WhatsApp</a>
+<a class="btn" href="https://wa.me/212763556489?text=Olá%2C%20quero%20DRIP%20CLIENT" target="_blank">COMPRAR VIA WHATSAPP</a>
+</article>
+
+<article class="card fluorite">
+<h3>💜 FLUORITE</h3>
+<p class="desc">Produto premium para gaming.<br>Consulte disponibilidade e versão atual diretamente no WhatsApp.</p>
+<div class="price">
+<div><span>1 Day</span><strong>$5</strong></div>
+<div><span>7 Days</span><strong>$15</strong></div>
+<div><span>30 Days</span><strong>$25</strong></div>
 </div>
+<a class="btn" href="https://wa.me/212763556489?text=Olá%2C%20quero%20FLUORITE" target="_blank">COMPRAR VIA WHATSAPP</a>
+</article>
+</section>
+
+<section class="certificate">
+<h3>🛡️ CERTIFICATE</h3>
+<div class="cert-price">$10</div>
+<p>Consulte os detalhes e a disponibilidade pelo WhatsApp.</p>
+<a class="whatsapp" href="https://wa.me/212763556489?text=Olá%2C%20quero%20CERTIFICATE%20por%20%2410" target="_blank">📱 +212 763-556489</a>
+</section>
+
+<div class="info">
+⚠️ As informações de compatibilidade podem variar conforme aparelho, jogo e atualização. Consulte o suporte antes da compra.
 </div>
 
-<footer>© 2026 GREEN CHEATS — جميع الحقوق محفوظة</footer>
+<footer>© 2026 GREEN CHEATS — PREMIUM GAMING STORE</footer>
 </div>
 </body>
 </html>
